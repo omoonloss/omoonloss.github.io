@@ -436,19 +436,37 @@ export const BOOKMARKS = [
             "title": "Todo lists",
             "links": [
               {
-                "title": "To Do",
-                "url": "https://to-do.live.com",
+                "title": "Superlist",
+                "url": "https://www.superlist.com"
+              },
+              {
+                "title": "TickTick",
+                "url": "https://ticktick.com",
                 "notes": [
                   {
-                    "title": "Microsoft To-Do",
-                    "utl": "https://todo.microsoft.com"
+                    "title": "滴答清单",
+                    "utl": "https://dida365.com"
                   }
                 ]
               },
               {
-                "title": "Todoist",
-                "url": "https://todoist.com"
+                "title": "Google Tasks",
+                "url": "https://tasks.google.com"
               },
+              {
+                "title": "Todoist",
+                "url": "https://www.todoist.com"
+              },
+              // {
+              //   "title": "To Do",
+              //   "url": "https://to-do.live.com",
+              //   "notes": [
+              //     {
+              //       "title": "Microsoft To-Do",
+              //       "utl": "https://todo.microsoft.com"
+              //     }
+              //   ]
+              // },
             ]
           },
           {
