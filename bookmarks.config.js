@@ -3272,7 +3272,7 @@ export const BOOKMARKS = [
             "links": [
               {
                 /*
-                Certificate Search.
+                * Certificate Search.
                 */
                 "title": "crt.sh | Certificate Search",
                 "url": "https://crt.sh",
@@ -3282,6 +3282,13 @@ export const BOOKMARKS = [
                     "url": "https://github.com/crtsh"
                   }
                 ]
+              },
+              {
+                /*
+                * Subdomain Enumeration via Certificate Transparency.
+                */
+                "title": "crt.name | Subdomain Enumeration",
+                "url": "https://crt.name"
               },
               {
                 /*
